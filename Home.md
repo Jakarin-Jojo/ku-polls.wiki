@@ -1,4 +1,4 @@
 ## KU Polls project document
-[Vision Statement](../../wiki/Vision-Statement)
+[Vision Statement](https://github.com/Jakarin-Jojo/ku-polls/wiki/Vision-Statement)
 
-[Wiki Home](../../wiki/Requirements)
+[Wiki Home](https://github.com/Jakarin-Jojo/ku-polls/wiki/Requirements)

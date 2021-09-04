@@ -11,6 +11,9 @@ The app will display the results of each poll correctly.
 6. Users can view the totals of their votes after the vote is complete.  
 7. Only admins can create poll questions.
 
+#Task
+See [Project Board for Iteration 1](https://github.com/Jakarin-Jojo/ku-polls/projects/1)
+
 # Acceptance Criteria
 1. The web app runs and shows a list of available poll questions.  
 2. All links will direct to each correct poll question.  
